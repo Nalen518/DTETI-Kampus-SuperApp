@@ -1,6 +1,6 @@
 # Log Ide Fitur untuk DTETI SuperApp 🚀
 
-Selamat datang di template repository untuk Studi Kasus 0.
+Selamat datang di template repository untuk Studi Kasus .
 
 ## Deskripsi Singkat SuperApp
 
